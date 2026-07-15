@@ -1,0 +1,70 @@
+body{
+    background:#FFF0F6;
+    font-family:'Segoe UI',sans-serif;
+}
+
+/* Navbar */
+.navbar{
+    background:#FF4F9A;
+}
+
+.navbar-brand{
+    font-weight:bold;
+}
+
+/* Card */
+.card{
+    border:none;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+/* Tombol Pink */
+.btn-pink{
+    background:#FF4F9A;
+    color:white;
+    border:none;
+}
+
+.btn-pink:hover{
+    background:#E63D87;
+    color:white;
+}
+
+/* Judul */
+.title{
+    color:#FF4F9A;
+    font-weight:bold;
+}
+
+/* Table */
+.table thead{
+    background:#FF4F9A;
+    color:white;
+}
+
+.table tbody tr:hover{
+    background:#FFE5F1;
+}
+
+/* Input */
+.form-control:focus,
+.form-select:focus{
+    border-color:#FF4F9A;
+    box-shadow:0 0 8px rgba(255,79,154,.3);
+}
+
+/* Card Statistik */
+.stat-card{
+    text-align:center;
+    padding:30px;
+}
+
+.stat-card h1{
+    color:#FF4F9A;
+    font-size:50px;
+}
+
+.stat-card p{
+    font-size:18px;
+}
